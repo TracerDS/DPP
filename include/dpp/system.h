@@ -15,6 +15,8 @@
 #	define DPP_USE_MACOS
 #elif defined(__unix__) || defined(__unix) || defined(unix)
 #	define DPP_USE_UNIX
+#elif defined(__HAIKU__)
+#   define DPP_USE_HAIKU
 #else
 #	error "Unknown platform"
 #endif
